@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3beaa282d02db142821f6a0e08726f8, type: 3}
+  m_Name: "\u6A61\u76AE\u7B4B"
+  m_EditorClassIdentifier: 
+  key: id2
+  itemName:
+    "\u4E2D\u6587": "\u6A61\u76AE\u7B4B"
+    "\u82F1\u6587": Rubber Band
+    "\u65E5\u6587": "\u8F2A\u30B4\u30E0"
+  icon: {fileID: 21300000, guid: ad2af98f1276f7248aa0a3a782320a8a, type: 3}
+  description:
+    "\u4E2D\u6587": "\u4F38\u7E2E\u81EA\u5982\u7684\u6A61\u76AE\u7B4B\uFF0C\u611F\u89BA\u53EF\u4EE5\u505A\u6709\u7528\u7684\u6771\u897F"
+    "\u82F1\u6587": A stretchy rubber band. Feels like it could be used to make something
+      useful.
+    "\u65E5\u6587": "\u3088\u304F\u4F38\u3073\u308B\u8F2A\u30B4\u30E0\u3060\u3002\u4F55\u304B\u5F79\u306B\u7ACB\u3064\u3082\u306E\u304C\u4F5C\u308C\u305D\u3046\u3060\u3002"
+  stackable: 1
+  maxStack: 99
+  worldPrefab: {fileID: 0}

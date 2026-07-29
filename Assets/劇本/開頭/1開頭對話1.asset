@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78a741fd793105b44ab8bbaf8d52a6ea, type: 3}
+  m_Name: "1\u958B\u982D\u5C0D\u8A711"
+  m_EditorClassIdentifier: 
+  TextFile: {fileID: 4900000, guid: e13b2f42718591342b02db338fa546f7, type: 3}
+  "\u5287\u672C":
+    "\u5217\u8868":
+    - _name:
+        "\u4E2D\u6587": "\u6211"
+        "\u82F1\u6587": Me
+        "\u65E5\u6587": "\u79C1"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u6211\u4EE5\u524D\u4E5F\u9019\u9EBC\u89BA\u5F97\u3002"
+        "\u82F1\u6587": I used to think so too.
+        "\u65E5\u6587": "\u79C1\u3082\u6614\u306F\u305D\u3046\u601D\u3063\u3066\u305F\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": "\u6211"
+        "\u82F1\u6587": Me
+        "\u65E5\u6587": "\u79C1"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u76F4\u5230\u6BCF\u4E00\u6B21\u8ABF\u67E5\uFF0C\u90FD\u8B8A\u6210\u300E\u53EA\u662F\u8AA4\u6703\u300F\u70BA\u6B62\u3002"
+        "\u82F1\u6587": Until every investigation ended up being "just a misunderstanding."
+        "\u65E5\u6587": "\u3067\u3082\u3001\u8ABF\u67FB\u3059\u308B\u305F\u3073\u306B\u300E\u305F\u3060\u306E\u52D8\u9055\u3044\u3060\u3063\u305F\u300F\u3063\u3066\u7D50\u672B\u3070\u304B\u308A\u3060\u3063\u305F\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": "\u9AD8\u7ACB\u6234"
+        "\u82F1\u6587": Gao Lidai
+        "\u65E5\u6587": "\u30AC\u30AA\u30FB\u30EA\u30FC\u30C0\u30A4"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u2026\u2026\u90A3\u9019\u6B21\uFF0C\u4E5F\u795D\u4F60\u9806\u5229\u5427\u3002\u81F3\u5C11\uFF0C\u5225\u518D\u5931\u671B\u4E86\u3002"
+        "\u82F1\u6587": ...Then I hope this one goes well. At the very least, I hope
+          you won't be disappointed again.
+        "\u65E5\u6587": "\u2026\u2026\u3058\u3083\u3042\u3001\u4ECA\u56DE\u3053\u305D\u3046\u307E\u304F\u3044\u304F\u3068\u3044\u3044\u306D\u3002\u305B\u3081\u3066\u3001\u3082\u3046\u304C\u3063\u304B\u308A\u3057\u306A\u3044\u3067\u6E08\u3080\u3088\u3046\u306B\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2

@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78a741fd793105b44ab8bbaf8d52a6ea, type: 3}
+  m_Name: "1\u958B\u982D\u5C0D\u8A713"
+  m_EditorClassIdentifier: 
+  TextFile: {fileID: 4900000, guid: 418a6e843423a5f4183d79d179831d4a, type: 3}
+  "\u5287\u672C":
+    "\u5217\u8868":
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u8F9B\u5408\u66C62024\u5E7411\u670820\u65E5"
+        "\u82F1\u6587": Xinhe Calendar, November 20, 2024
+        "\u65E5\u6587": "\u8F9B\u5408\u66A62024\u5E7411\u670820\u65E5"
+      "\u52D5\u756Bdata":
+      - second: 1
+        ani_Name: "\u5C0D\u8A71\u6846\u5207\u63DB\u9ED1\u80CC\u6A21\u5F0F"
+        value: 
+        Type: 0
+      - second: 1
+        ani_Name: "\u4E92\u52D5"
+        value: "\u6905\u5B50"
+        Type: 0
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u6211\u662F\u795E\u79D8\u7814\u7A76\u793E\u7684\u793E\u9577\u3002"
+        "\u82F1\u6587": I'm the president of the Mystery Research Club.
+        "\u65E5\u6587": "\u79C1\u306F\u795E\u79D8\u7814\u7A76\u90E8\u306E\u90E8\u9577\u3060\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u5C08\u9580\u8ABF\u67E5\u6821\u5167\u5916\u7684\u672A\u77E5\u751F\u7269\u8207\u602A\u8AC7\u3002"
+        "\u82F1\u6587": We investigate mysterious creatures and urban legends, both
+          on and off campus.
+        "\u65E5\u6587": "\u5B66\u5185\u5916\u306E\u672A\u78BA\u8A8D\u751F\u7269\u3084\u602A\u8AC7\u3092\u5C02\u9580\u306B\u8ABF\u67FB\u3057\u3066\u3044\u308B\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u53EA\u53EF\u60DC\u3002"
+        "\u82F1\u6587": Unfortunately.
+        "\u65E5\u6587": "\u3060\u304C\u3001\u6B8B\u5FF5\u306A\u3053\u3068\u306B\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u5927\u90E8\u5206\u602A\u8AC7\u6700\u5F8C\u90FD\u53EA\u6709\u4E00\u500B\u7B54\u6848\u3002"
+        "\u82F1\u6587": Most mysteries end with only one answer.
+        "\u65E5\u6587": "\u307B\u3068\u3093\u3069\u306E\u602A\u8AC7\u306E\u7D50\u672B\u306F\u3001\u3044\u3064\u3082\u4E00\u3064\u3060\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u8AA4\u6703\u3002"
+        "\u82F1\u6587": A misunderstanding.
+        "\u65E5\u6587": "\u52D8\u9055\u3044\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u6709\u4EBA\u770B\u932F\u4E86\u3002\r\n\r\u6709\u4EBA\u807D\u932F\u4E86\u3002\r\n\r\u6709\u4EBA\u60F3\u592A\u591A\u4E86\u3002"
+        "\u82F1\u6587": "Someone saw it wrong.\r\n\rSomeone heard it wrong.\r\n\rSomeone
+          just imagined too much."
+        "\u65E5\u6587": "\u8AB0\u304B\u304C\u898B\u9593\u9055\u3048\u305F\u3002\r\n\r\u8AB0\u304B\u304C\u805E\u304D\u9593\u9055\u3048\u305F\u3002\r\n\r\u8AB0\u304B\u304C\u8003\u3048\u3059\u304E\u305F\u3060\u3051\u3060\u3063\u305F\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": none
+        "\u82F1\u6587": none
+        "\u65E5\u6587": none
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u800C\u4ECA\u5929\u3002\r\n\r\u6211\u4E5F\u4EE5\u70BA\u6703\u662F\u5982\u6B64\u3002"
+        "\u82F1\u6587": "And today...\r\n\rI thought it would be the same."
+        "\u65E5\u6587": "\u305D\u3057\u3066\u4ECA\u65E5\u3082\u3002\r\n\r\u305D\u3046\u306A\u308B\u3068\u601D\u3063\u3066\u3044\u305F\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: -1
+    - _name:
+        "\u4E2D\u6587": ???
+        "\u82F1\u6587": ???
+        "\u65E5\u6587": ???
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u54C8\u56C9\uFF01\u6709\u807D\u5230\u55CE\uFF1F"
+        "\u82F1\u6587": Hello! Are you listening?
+        "\u65E5\u6587": "\u3082\u3057\u3082\u3057\uFF01\u805E\u3053\u3048\u3066\u308B\uFF1F"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": ???
+        "\u82F1\u6587": ???
+        "\u65E5\u6587": ???
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u4F60\u53C8\u518D\u767C\u5446\u4E86\u3002"
+        "\u82F1\u6587": You're spacing out again.
+        "\u65E5\u6587": "\u307E\u305F\u307C\u30FC\u3063\u3068\u3057\u3066\u308B\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2

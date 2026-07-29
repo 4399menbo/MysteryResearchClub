@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ff2a3e412d0cd84c8bdfe0d989d302f, type: 3}
+  m_Name: "\u7AF9\u7B77\u69CD"
+  m_EditorClassIdentifier: 
+  key: afaggzx
+  itemName:
+    "\u4E2D\u6587": "\u7AF9\u7B77\u69CD"
+    "\u82F1\u6587": Chopstick Gun
+    "\u65E5\u6587": "\u5272\u308A\u7BB8\u9283"
+  icon: {fileID: 21300000, guid: 4a9c79f0bfac260429ddc9e7373db5f7, type: 3}
+  description:
+    "\u4E2D\u6587": "\u88DD\u5099\u5728\u624B\u4E0A\u80FD\u7528\u4F86\u64CA\u9000\u90AA\u60E1\u7684\u87D1\u8782\u3002"
+    "\u82F1\u6587": Equip it to drive away those evil cockroaches.
+    "\u65E5\u6587": "\u88C5\u5099\u3059\u308C\u3070\u3001\u90AA\u60AA\u306A\u30B4\u30AD\u30D6\u30EA\u3092\u8FFD\u3044\u6255\u3048\u308B\u3002"
+  "\u624B\u6301prefab": {fileID: 3746995994076783549, guid: eb018e0d368564c45926f2d399077285, type: 3}
+  "\u51B7\u537B\u79D2\u6578": 0.5

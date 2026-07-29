@@ -1,0 +1,38 @@
+{
+    "匯出json": [
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "我",
+                "Me",
+                "私"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "好好好，你說的都對",
+                "Alright, alright. You're right.",
+                "はいはい、君の言う通り。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "高立戴",
+                "Gao Lidai",
+                "ガオ・リーダイ"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "...",
+                "...",
+                "……"
+            ]
+        }
+    ]
+}

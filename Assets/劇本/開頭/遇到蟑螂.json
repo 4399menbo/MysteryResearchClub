@@ -1,0 +1,28 @@
+{
+    "匯出json": [
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "我",
+                "Me",
+                "私"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [
+                {
+                    "second": 0.5,
+                    "ani_Name": "加進度",
+                    "value": "",
+                    "Type": 0
+                }
+            ],
+            "_selectJson": [],
+            "_Talk": [
+                "糟了，我最討厭蟑螂了。",
+                "Oh no... I hate cockroaches.",
+                "しまった……ゴキブリだけは本当に苦手なんだ。"
+            ]
+        }
+    ]
+}

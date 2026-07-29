@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78a741fd793105b44ab8bbaf8d52a6ea, type: 3}
+  m_Name: "1\u958B\u982D\u5C0D\u8A710"
+  m_EditorClassIdentifier: 
+  TextFile: {fileID: 4900000, guid: c414925359ef6484c99719980776ed2a, type: 3}
+  "\u5287\u672C":
+    "\u5217\u8868":
+    - _name:
+        "\u4E2D\u6587": "\u9AD8\u7ACB\u6234"
+        "\u82F1\u6587": Gao Lidai
+        "\u65E5\u6587": "\u30AC\u30AA\u30FB\u30EA\u30FC\u30C0\u30A4"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u4F60\u7B49\u7B49\u8981\u53BB\u8ABF\u67E5\u5716\u66F8\u9928\u7684\u5F71\u5B50\u4E8B\u4EF6\u55CE\uFF1F\u597D\u53B2\u5BB3\u5594\uFF01"
+        "\u82F1\u6587": Are you going to investigate the Library Shadow case later?
+          That's so cool!
+        "\u65E5\u6587": "\u3053\u308C\u304B\u3089\u56F3\u66F8\u9928\u306E\u5F71\u4E8B\u4EF6\u3092\u8ABF\u67FB\u3057\u306B\u884C\u304F\u306E\uFF1F\u3059\u3054\u3044\u306D\uFF01"
+      "\u52D5\u756Bdata":
+      - second: 0.5
+        ani_Name: "\u671D\u5411"
+        value: "\u9AD8\u7ACB\u6234"
+        Type: 0
+      - second: 0.5
+        ani_Name: "\u52A0\u9032\u5EA6"
+        value: 
+        Type: 0
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": "\u6211"
+        "\u82F1\u6587": Me
+        "\u65E5\u6587": "\u79C1"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u53EA\u662F\u4F8B\u884C\u8ABF\u67E5\u800C\u5DF2\u3002\u5225\u62B1\u592A\u5927\u671F\u5F85\u6BD4\u8F03\u597D\u3002"
+        "\u82F1\u6587": It's just a routine investigation. Don't get your hopes up.
+        "\u65E5\u6587": "\u305F\u3060\u306E\u5B9A\u4F8B\u8ABF\u67FB\u3060\u3088\u3002\u3042\u307E\u308A\u671F\u5F85\u3057\u306A\u3044\u307B\u3046\u304C\u3044\u3044\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": "\u9AD8\u7ACB\u6234"
+        "\u82F1\u6587": Gao Lidai
+        "\u65E5\u6587": "\u30AC\u30AA\u30FB\u30EA\u30FC\u30C0\u30A4"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u4F60\u4E0A\u6B21\u4E0D\u662F\u9084\u8DD1\u53BB\u5EE2\u68C4\u9632\u7A7A\u6D1E\uFF1F"
+        "\u82F1\u6587": Didn't you go to that abandoned air-raid shelter last time?
+        "\u65E5\u6587": "\u3053\u306E\u524D\u3001\u5EC3\u9632\u7A7A\u58D5\u306B\u3082\u884C\u3063\u3066\u305F\u3058\u3083\u306A\u3044\uFF1F"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": "\u6211"
+        "\u82F1\u6587": Me
+        "\u65E5\u6587": "\u79C1"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u624D\u4E0D\u662F\uFF0C\u90A3\u53EA\u662F\u500B\u666E\u901A\u7684\u5730\u4E0B\u5BA4\u3002"
+        "\u82F1\u6587": No, it wasn't. It was just an ordinary basement.
+        "\u65E5\u6587": "\u9055\u3046\u3088\u3002\u3042\u308C\u306F\u305F\u3060\u306E\u666E\u901A\u306E\u5730\u4E0B\u5BA4\u3060\u3063\u305F\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": "\u9AD8\u7ACB\u6234"
+        "\u82F1\u6587": Gao Lidai
+        "\u65E5\u6587": "\u30AC\u30AA\u30FB\u30EA\u30FC\u30C0\u30A4"
+      _selectJson:
+      - _event: 1
+        _interface: {fileID: 11400000, guid: 10bf30fe22b98f14699fe5ad36731c98, type: 2}
+        _talk:
+          "\u4E2D\u6587": "\u7121\u804A"
+          "\u82F1\u6587": Boring.
+          "\u65E5\u6587": "\u3064\u307E\u3089\u306A\u3044"
+      - _event: 1
+        _interface: {fileID: 11400000, guid: acf1e267e9c2e974185347604ce43379, type: 2}
+        _talk:
+          "\u4E2D\u6587": "\u53E5\u9EDE\u4ED6"
+          "\u82F1\u6587": End the conversation.
+          "\u65E5\u6587": "\u8A71\u3092\u5207\u308A\u4E0A\u3052\u308B"
+      _Talk:
+        "\u4E2D\u6587": "\u6B38\uFF5E\u597D\u7121\u804A\u5594\u3002\u4F60\u4E0D\u89BA\u5F97\u672A\u77E5\u7684\u6771\u897F\u624D\u6709\u8DA3\u55CE\uFF1F"
+        "\u82F1\u6587": Aww, that's boring. Don't you think the unknown is what makes
+          things interesting?
+        "\u65E5\u6587": "\u3048\u30FC\u3001\u3064\u307E\u3093\u306A\u3044\u3002\u672A\u77E5\u306E\u3082\u306E\u3060\u304B\u3089\u3053\u305D\u9762\u767D\u3044\u3068\u601D\u308F\u306A\u3044\uFF1F"
+      "\u52D5\u756Bdata": []
+      whoTalk: 3

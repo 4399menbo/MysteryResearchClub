@@ -1,0 +1,55 @@
+{
+    "匯出json": [
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "我",
+                "Me",
+                "私"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "我以前也這麼覺得。",
+                "I used to think so too.",
+                "私も昔はそう思ってた。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "我",
+                "Me",
+                "私"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "直到每一次調查，都變成『只是誤會』為止。",
+                "Until every investigation ended up being \"just a misunderstanding.\"",
+                "でも、調査するたびに『ただの勘違いだった』って結末ばかりだった。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "高立戴",
+                "Gao Lidai",
+                "ガオ・リーダイ"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "……那這次，也祝你順利吧。至少，別再失望了。",
+                "...Then I hope this one goes well. At the very least, I hope you won't be disappointed again.",
+                "……じゃあ、今回こそうまくいくといいね。せめて、もうがっかりしないで済むように。"
+            ]
+        }
+    ]
+}

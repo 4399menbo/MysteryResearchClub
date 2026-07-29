@@ -1,0 +1,187 @@
+{
+    "匯出json": [
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [
+                {
+                    "second": 1,
+                    "ani_Name": "對話框切換黑背模式",
+                    "value": "",
+                    "Type": 0
+                },
+                {
+                    "second": 1,
+                    "ani_Name": "互動",
+                    "value": "椅子",
+                    "Type": 0
+                }
+            ],
+            "_selectJson": [],
+            "_Talk": [
+                "辛合曆2024年11月20日",
+                "Xinhe Calendar, November 20, 2024",
+                "辛合暦2024年11月20日"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "我是神秘研究社的社長。",
+                "I'm the president of the Mystery Research Club.",
+                "私は神秘研究部の部長だ。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "專門調查校內外的未知生物與怪談。",
+                "We investigate mysterious creatures and urban legends, both on and off campus.",
+                "学内外の未確認生物や怪談を専門に調査している。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "只可惜。",
+                "Unfortunately.",
+                "だが、残念なことに。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "大部分怪談最後都只有一個答案。",
+                "Most mysteries end with only one answer.",
+                "ほとんどの怪談の結末は、いつも一つだ。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "誤會。",
+                "A misunderstanding.",
+                "勘違い。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "有人看錯了。\r\n\r有人聽錯了。\r\n\r有人想太多了。",
+                "Someone saw it wrong.\r\n\rSomeone heard it wrong.\r\n\rSomeone just imagined too much.",
+                "誰かが見間違えた。\r\n\r誰かが聞き間違えた。\r\n\r誰かが考えすぎただけだった。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "none",
+                "none",
+                "none"
+            ],
+            "_whoTalk": -1,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "而今天。\r\n\r我也以為會是如此。",
+                "And today...\r\n\rI thought it would be the same.",
+                "そして今日も。\r\n\rそうなると思っていた。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "???",
+                "???",
+                "???"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "哈囉！有聽到嗎？",
+                "Hello! Are you listening?",
+                "もしもし！聞こえてる？"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "???",
+                "???",
+                "???"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "你又再發呆了。",
+                "You're spacing out again.",
+                "またぼーっとしてる。"
+            ]
+        }
+    ]
+}

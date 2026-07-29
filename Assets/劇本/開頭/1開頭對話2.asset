@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78a741fd793105b44ab8bbaf8d52a6ea, type: 3}
+  m_Name: "1\u958B\u982D\u5C0D\u8A712"
+  m_EditorClassIdentifier: 
+  TextFile: {fileID: 4900000, guid: f7ae85e33fff41b42b1322eb3491ded4, type: 3}
+  "\u5287\u672C":
+    "\u5217\u8868":
+    - _name:
+        "\u4E2D\u6587": "\u6211"
+        "\u82F1\u6587": Me
+        "\u65E5\u6587": "\u79C1"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u597D\u597D\u597D\uFF0C\u4F60\u8AAA\u7684\u90FD\u5C0D"
+        "\u82F1\u6587": Alright, alright. You're right.
+        "\u65E5\u6587": "\u306F\u3044\u306F\u3044\u3001\u541B\u306E\u8A00\u3046\u901A\u308A\u3002"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2
+    - _name:
+        "\u4E2D\u6587": "\u9AD8\u7ACB\u6234"
+        "\u82F1\u6587": Gao Lidai
+        "\u65E5\u6587": "\u30AC\u30AA\u30FB\u30EA\u30FC\u30C0\u30A4"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": ...
+        "\u82F1\u6587": ...
+        "\u65E5\u6587": "\u2026\u2026"
+      "\u52D5\u756Bdata": []
+      whoTalk: 2

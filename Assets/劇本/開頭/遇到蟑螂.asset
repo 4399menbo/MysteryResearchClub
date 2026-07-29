@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78a741fd793105b44ab8bbaf8d52a6ea, type: 3}
+  m_Name: "\u9047\u5230\u87D1\u8782"
+  m_EditorClassIdentifier: 
+  TextFile: {fileID: 4900000, guid: a2979a9ee2b916a42a9be13ca5b5b9de, type: 3}
+  "\u5287\u672C":
+    "\u5217\u8868":
+    - _name:
+        "\u4E2D\u6587": "\u6211"
+        "\u82F1\u6587": Me
+        "\u65E5\u6587": "\u79C1"
+      _selectJson: []
+      _Talk:
+        "\u4E2D\u6587": "\u7CDF\u4E86\uFF0C\u6211\u6700\u8A0E\u53AD\u87D1\u8782\u4E86\u3002"
+        "\u82F1\u6587": Oh no... I hate cockroaches.
+        "\u65E5\u6587": "\u3057\u307E\u3063\u305F\u2026\u2026\u30B4\u30AD\u30D6\u30EA\u3060\u3051\u306F\u672C\u5F53\u306B\u82E6\u624B\u306A\u3093\u3060\u3002"
+      "\u52D5\u756Bdata":
+      - second: 0.5
+        ani_Name: "\u52A0\u9032\u5EA6"
+        value: 
+        Type: 0
+      whoTalk: 2

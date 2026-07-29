@@ -1,0 +1,121 @@
+{
+    "匯出json": [
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "高立戴",
+                "Gao Lidai",
+                "ガオ・リーダイ"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [
+                {
+                    "second": 0.5,
+                    "ani_Name": "朝向",
+                    "value": "高立戴",
+                    "Type": 0
+                },
+                {
+                    "second": 0.5,
+                    "ani_Name": "加進度",
+                    "value": "",
+                    "Type": 0
+                }
+            ],
+            "_selectJson": [],
+            "_Talk": [
+                "你等等要去調查圖書館的影子事件嗎？好厲害喔！",
+                "Are you going to investigate the Library Shadow case later? That's so cool!",
+                "これから図書館の影事件を調査しに行くの？すごいね！"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "我",
+                "Me",
+                "私"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "只是例行調查而已。別抱太大期待比較好。",
+                "It's just a routine investigation. Don't get your hopes up.",
+                "ただの定例調査だよ。あまり期待しないほうがいい。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "高立戴",
+                "Gao Lidai",
+                "ガオ・リーダイ"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "你上次不是還跑去廢棄防空洞？",
+                "Didn't you go to that abandoned air-raid shelter last time?",
+                "この前、廃防空壕にも行ってたじゃない？"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "我",
+                "Me",
+                "私"
+            ],
+            "_whoTalk": 2,
+            "_eventJson": [],
+            "_selectJson": [],
+            "_Talk": [
+                "才不是，那只是個普通的地下室。",
+                "No, it wasn't. It was just an ordinary basement.",
+                "違うよ。あれはただの普通の地下室だった。"
+            ]
+        },
+        {
+            "_people1Icon": "no",
+            "_people2Icon": "no",
+            "_name": [
+                "高立戴",
+                "Gao Lidai",
+                "ガオ・リーダイ"
+            ],
+            "_whoTalk": 3,
+            "_eventJson": [],
+            "_selectJson": [
+                {
+                    "_event": 1,
+                    "_interface": "test1",
+                    "_talk": [
+                        "無聊",
+                        "Boring.",
+                        "つまらない"
+                    ]
+                },
+                {
+                    "_event": 1,
+                    "_interface": "test2",
+                    "_talk": [
+                        "句點他",
+                        "End the conversation.",
+                        "話を切り上げる"
+                    ]
+                }
+            ],
+            "_Talk": [
+                "欸～好無聊喔。你不覺得未知的東西才有趣嗎？",
+                "Aww, that's boring. Don't you think the unknown is what makes things interesting?",
+                "えー、つまんない。未知のものだからこそ面白いと思わない？"
+            ]
+        }
+    ]
+}
